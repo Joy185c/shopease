@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Court Low Leather Sneakers">
+  <defs>
+    <radialGradient id="studioBg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FBFBF9"/>
+      <stop offset="100%" stop-color="#ECEAE4"/>
+    </radialGradient>
+    <linearGradient id="leatherGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#ECEAE3"/>
+    </linearGradient>
+    <linearGradient id="gumSole" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D4B28A"/>
+      <stop offset="100%" stop-color="#B99164"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#studioBg)"/>
+  <ellipse cx="304" cy="436" rx="196" ry="22" fill="#18181B" fill-opacity="0.1"/>
+  <!-- Upper -->
+  <path d="M120 356 L132 252 C146 254, 174 274, 212 276 L268 230 C292 238, 336 276, 386 300 C444 316, 488 332, 488 364 Z" fill="url(#leatherGrad)" stroke="#DCD9D0" stroke-width="2"/>
+  <!-- Heel Tab -->
+  <path d="M126 254 L158 262 L152 308 L120 304 Z" fill="#0F5132"/>
+  <!-- Midsole & Gum Outsole -->
+  <path d="M116 364 L490 364 C494 388, 484 402, 466 404 L132 404 C116 404, 112 386, 116 364 Z" fill="#F4F3EF" stroke="#D6D3CB" stroke-width="2"/>
+  <path d="M126 396 L474 396 C474 412, 464 418, 446 418 L142 418 C126 418, 122 410, 126 396 Z" fill="url(#gumSole)"/>
+  <!-- Laces & Stitch Lines -->
+  <path d="M268 238 L312 258 M282 254 L326 274 M296 270 L340 290 M310 286 L354 306" stroke="#D4D4D8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M156 322 C220 330, 300 326, 372 346" fill="none" stroke="#E4E2DA" stroke-width="2" stroke-dasharray="4 4"/>
+</svg>

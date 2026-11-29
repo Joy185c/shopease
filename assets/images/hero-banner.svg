@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Curated ShopEase lifestyle collection">
+  <defs>
+    <linearGradient id="stoneBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F3EE"/>
+      <stop offset="55%" stop-color="#EBE7DF"/>
+      <stop offset="100%" stop-color="#E2DDD3"/>
+    </linearGradient>
+    <linearGradient id="sunBeam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D8BC87"/>
+      <stop offset="50%" stop-color="#B9965B"/>
+      <stop offset="100%" stop-color="#8C6D3B"/>
+    </linearGradient>
+    <linearGradient id="darkMetal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3F3F46"/>
+      <stop offset="100%" stop-color="#18181B"/>
+    </linearGradient>
+    <linearGradient id="clayGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E6DFD3"/>
+      <stop offset="100%" stop-color="#C8BEB0"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#18181B" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <!-- Travertine Stone Backdrop -->
+  <rect width="800" height="600" fill="url(#stoneBg)"/>
+  <polygon points="0,0 520,0 260,600 0,600" fill="url(#sunBeam)"/>
+
+  <!-- Architectural Pedestal Blocks -->
+  <rect x="72" y="390" width="656" height="140" rx="16" fill="#DDD7CC"/>
+  <rect x="72" y="390" width="656" height="6" rx="3" fill="#EAE5DC"/>
+
+  <!-- Left: Folded Linen Apparel Stack -->
+  <g filter="url(#softShadow)">
+    <rect x="115" y="302" width="180" height="44" rx="10" fill="#4B584E"/>
+    <rect x="122" y="346" width="174" height="44" rx="10" fill="#D9D3C7"/>
+    <rect x="115" y="302" width="180" height="8" rx="4" fill="#5D6B60"/>
+    <line x1="145" y1="324" x2="265" y2="324" stroke="#39443B" stroke-width="2" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- Center-Left: Cordless Brass & Opal Lamp -->
+  <g filter="url(#softShadow)">
+    <rect x="332" y="370" width="96" height="20" rx="10" fill="url(#brassGrad)"/>
+    <rect x="373" y="246" width="14" height="126" fill="url(#brassGrad)"/>
+    <path d="M312 246 C312 178, 448 178, 448 246 Z" fill="#FAF8F3" stroke="#E5E1D8" stroke-width="2"/>
+    <ellipse cx="380" cy="246" rx="68" ry="8" fill="#E8E4DA"/>
+  </g>
+
+  <!-- Center-Right: Ceramic Carafe -->
+  <g filter="url(#softShadow)">
+    <path d="M492 260 L558 260 L574 376 C575 385, 567 390, 558 390 L492 390 C483 390, 475 385, 476 376 Z" fill="url(#clayGrad)"/>
+    <path d="M558 282 C586 282, 590 340, 566 350" fill="none" stroke="#C8BEB0" stroke-width="10" stroke-linecap="round"/>
+    <path d="M482 222 L568 222 L552 260 L498 260 Z" fill="#D7CFC2"/>
+    <ellipse cx="525" cy="222" rx="43" ry="7" fill="#C4BBB0"/>
+  </g>
+
+  <!-- Right: Studio Headphones on Stand -->
+  <g filter="url(#softShadow)">
+    <rect x="618" y="376" width="72" height="14" rx="7" fill="#27272A"/>
+    <rect x="651" y="210" width="6" height="168" fill="#52525B"/>
+    <path d="M600 264 C600 185, 708 185, 708 264" fill="none" stroke="url(#darkMetal)" stroke-width="14" stroke-linecap="round"/>
+    <rect x="588" y="256" width="26" height="58" rx="13" fill="#27272A"/>
+    <rect x="694" y="256" width="26" height="58" rx="13" fill="#27272A"/>
+    <rect x="606" y="264" width="12" height="42" rx="6" fill="#0F5132"/>
+    <rect x="690" y="264" width="12" height="42" rx="6" fill="#0F5132"/>
+  </g>
+
+  <!-- Foreground Minimalist Watch -->
+  <g filter="url(#softShadow)" transform="translate(260, 430)">
+    <rect x="0" y="16" width="120" height="22" rx="11" fill="#0F5132"/>
+    <circle cx="60" cy="27" r="24" fill="#D4D4D8"/>
+    <circle cx="60" cy="27" r="19" fill="#18181B"/>
+    <line x1="60" y1="27" x2="60" y2="14" stroke="#FAFAFA" stroke-width="2" stroke-linecap="round"/>
+    <line x1="60" y1="27" x2="70" y2="30" stroke="#A7F3D0" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

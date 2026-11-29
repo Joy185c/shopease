@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ShopEase — Curated modern essentials across electronics, fashion, home living, and everyday accessories.">
+  <title>ShopEase — Modern Online Shopping</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS (Official CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- External Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================================================
+       1. HEADER & RESPONSIVE NAVBAR
+       ========================================================= -->
+  <header id="site-header" class="sticky-top">
+    <nav class="navbar navbar-expand-lg" aria-label="Primary navigation">
+      <div class="container">
+        <a class="navbar-brand brand-logo" href="#hero" data-nav-target="hero">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+          </span>
+          <span class="brand-name">ShopEase</span>
+        </a>
+
+        <div class="d-flex align-items-center gap-2 order-lg-3">
+          <button type="button" id="wishlist-nav-btn" class="btn btn-icon-indicator" aria-label="Open wishlist drawer" aria-controls="se-wishlist-drawer" aria-expanded="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+            <span class="d-none d-md-inline">Wishlist</span>
+            <span id="wishlist-count" class="cart-badge badge-neutral">0</span>
+          </button>
+
+          <button type="button" id="cart-nav-btn" class="btn btn-cart-indicator" aria-label="Open shopping cart drawer" aria-controls="se-cart-drawer" aria-expanded="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span class="d-none d-sm-inline">Cart</span>
+            <span id="cart-count" class="cart-badge">0</span>
+          </button>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNav" aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation menu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-lg-2" id="primaryNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#hero" data-nav-target="hero">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#categories" data-nav-target="categories">Categories</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#products" data-nav-target="products">Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#promotions" data-nav-target="promotions">Offers</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#account" data-nav-target="account">Account</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact" data-nav-target="contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         2. HERO / WELCOME BANNER
+         ========================================================= -->
+    <section id="hero" class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-12 col-lg-6">
+            <p class="section-eyebrow">New Season Collection</p>
+            <h1 class="hero-title">Thoughtful essentials for everyday living.</h1>
+            <p class="hero-description">
+              Welcome to ShopEase. Discover durable electronics, tailored apparel, warm homeware, and commuter accessories designed with clean craft and honest pricing.
+            </p>
+            <div class="hero-actions">
+              <a href="#products" id="shop-now-btn" class="btn btn-brand btn-lg">Shop Now</a>
+              <a href="#promotions" class="btn btn-outline-neutral btn-lg">Discount Calculator</a>
+            </div>
+            <ul class="hero-highlights list-unstyled" aria-label="Store highlights">
+              <li>Free delivery over $100</li>
+              <li>30-day easy returns</li>
+              <li>Verified quality materials</li>
+            </ul>
+          </div>
+          <div class="col-12 col-lg-6">
+            <figure class="hero-media-frame">
+              <img src="assets/images/hero-banner.svg" alt="Curated ShopEase lifestyle collection featuring wireless headphones, ceramic carafe, linen shirt, and watch on stone surface" class="hero-banner-img img-fluid">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. CATEGORIES SECTION (HTML List Elements)
+         ========================================================= -->
+    <section id="categories" class="section-block section-tinted">
+      <div class="container">
+        <div class="section-header d-flex flex-column flex-md-row justify-content-md-between align-items-md-end gap-3">
+          <div>
+            <p class="section-eyebrow">Browse by Department</p>
+            <h2 class="section-title">Shop by Category</h2>
+          </div>
+          <p class="section-subtitle mb-0">Select a category below to filter our catalog immediately.</p>
+        </div>
+
+        <ul class="category-list" id="category-list" aria-label="Product categories">
+          <li class="category-list-item">
+            <button type="button" class="category-card active" data-category="All" aria-pressed="true">
+              <span class="category-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="14" width="7" height="7"></rect>
+                  <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+              </span>
+              <span class="category-meta">
+                <span class="category-name">All Products</span>
+                <span class="category-count">8 items</span>
+              </span>
+            </button>
+          </li>
+          <li class="category-list-item">
+            <button type="button" class="category-card" data-category="Electronics" aria-pressed="false">
+              <span class="category-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+                  <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+                </svg>
+              </span>
+              <span class="category-meta">
+                <span class="category-name">Electronics</span>
+                <span class="category-count">Audio &amp; Wearables</span>
+              </span>
+            </button>
+          </li>
+          <li class="category-list-item">
+            <button type="button" class="category-card" data-category="Fashion" aria-pressed="false">
+              <span class="category-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"></path>
+                </svg>
+              </span>
+              <span class="category-meta">
+                <span class="category-name">Fashion</span>
+                <span class="category-count">Apparel &amp; Footwear</span>
+              </span>
+            </button>
+          </li>
+          <li class="category-list-item">
+            <button type="button" class="category-card" data-category="Home & Living" aria-pressed="false">
+              <span class="category-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                  <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+              </span>
+              <span class="category-meta">
+                <span class="category-name">Home &amp; Living</span>
+                <span class="category-count">Lighting &amp; Kitchen</span>
+              </span>
+            </button>
+          </li>
+          <li class="category-list-item">
+            <button type="button" class="category-card" data-category="Accessories" aria-pressed="false">
+              <span class="category-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+              </span>
+              <span class="category-meta">
+                <span class="category-name">Accessories</span>
+                <span class="category-count">Carry &amp; Eyewear</span>
+              </span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. FEATURED PRODUCTS (CSS Grid Showcase)
+         ========================================================= -->
+    <section id="featured" class="section-block">
+      <div class="container">
+        <div class="section-header d-flex flex-column flex-md-row justify-content-md-between align-items-md-end gap-3">
+          <div>
+            <p class="section-eyebrow">Editor's Picks</p>
+            <h2 class="section-title">Featured Products</h2>
+          </div>
+          <a href="#products" class="text-link">View full catalog</a>
+        </div>
+
+        <div class="featured-grid">
+          <article class="featured-card featured-card-primary">
+            <div class="featured-media">
+              <img src="assets/images/product-headphones.svg" alt="Studio ANC Wireless Headphones in matte charcoal" loading="lazy">
+            </div>
+            <div class="featured-body">
+              <span class="product-badge">Best Seller</span>
+              <h3 class="featured-title">Studio ANC Wireless Headphones</h3>
+              <p class="featured-desc">40-hour battery life, adaptive noise cancellation, and memory-foam acoustic cushions.</p>
+              <div class="featured-footer">
+                <span class="product-price">$189.00</span>
+                <div class="d-flex flex-wrap gap-2">
+                  <button type="button" class="btn btn-outline-neutral btn-sm" onclick="openQuickView(1)">Quick View</button>
+                  <button type="button" class="btn btn-brand" onclick="addToCart(1)">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="featured-card">
+            <div class="featured-media">
+              <img src="assets/images/product-lamp.svg" alt="Cordless Opal Table Lamp in brushed brass" loading="lazy">
+            </div>
+            <div class="featured-body">
+              <span class="product-badge product-badge-offer">20% Off</span>
+              <h3 class="featured-title">Cordless Opal Table Lamp</h3>
+              <p class="featured-desc">Three-stage warm dimming with rechargeable USB-C base for desk or bedside.</p>
+              <div class="featured-footer">
+                <span class="product-price">$112.00</span>
+                <div class="d-flex flex-wrap gap-2">
+                  <button type="button" class="btn btn-outline-neutral btn-sm" onclick="openQuickView(5)">Quick View</button>
+                  <button type="button" class="btn btn-outline-brand btn-sm" onclick="addToCart(5)">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="featured-card">
+            <div class="featured-media">
+              <img src="assets/images/product-jacket.svg" alt="Tailored Cotton Overshirt in olive-charcoal" loading="lazy">
+            </div>
+            <div class="featured-body">
+              <span class="product-badge">New Arrival</span>
+              <h3 class="featured-title">Tailored Cotton Overshirt</h3>
+              <p class="featured-desc">Heavyweight organic brushed twill with reinforced corozo nut buttons.</p>
+              <div class="featured-footer">
+                <span class="product-price">$88.00</span>
+                <div class="d-flex flex-wrap gap-2">
+                  <button type="button" class="btn btn-outline-neutral btn-sm" onclick="openQuickView(3)">Quick View</button>
+                  <button type="button" class="btn btn-outline-brand btn-sm" onclick="addToCart(3)">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. PRODUCT LISTING (Bootstrap 5 Responsive Grid)
+         ========================================================= -->
+    <section id="products" class="section-block section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <div class="row align-items-end g-3">
+            <div class="col-12 col-lg-5">
+              <p class="section-eyebrow">Full Catalog</p>
+              <h2 class="section-title mb-0">Explore Products</h2>
+            </div>
+            <div class="col-12 col-lg-7">
+              <div class="catalog-controls d-flex flex-column flex-sm-row gap-2 justify-content-lg-end">
+                <div class="flex-grow-1 flex-sm-grow-0">
+                  <label for="product-search" class="visually-hidden">Search products</label>
+                  <input type="search" id="product-search" class="form-control" placeholder="Search products...">
+                </div>
+                <div>
+                  <label for="product-sort" class="visually-hidden">Sort products</label>
+                  <select id="product-sort" class="form-select">
+                    <option value="default">Sort: Featured</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="name-asc">Name: A to Z</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-3">
+            <div class="filter-pills" id="filter-pills" role="group" aria-label="Filter products by category">
+              <button type="button" class="filter-pill active" data-category="All">All</button>
+              <button type="button" class="filter-pill" data-category="Electronics">Electronics</button>
+              <button type="button" class="filter-pill" data-category="Fashion">Fashion</button>
+              <button type="button" class="filter-pill" data-category="Home & Living">Home &amp; Living</button>
+              <button type="button" class="filter-pill" data-category="Accessories">Accessories</button>
+            </div>
+            <p id="product-result-count" class="result-count mb-0">Showing 8 products</p>
+          </div>
+        </div>
+
+        <!-- Bootstrap 5 Responsive Grid: Mobile 1 col, Tablet 2 cols, Laptop 3 cols, Desktop 4 cols -->
+        <div id="product-grid" class="row g-4">
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3 product-col" data-id="1" data-category="Electronics" data-price="189" data-name="Studio ANC Wireless Headphones">
+            <article class="card product-card h-100">
+              <div class="product-img-wrap">
+                <span class="product-badge product-badge-offer">15% Off</span>
+                <button type="button" class="wishlist-toggle-btn" data-wishlist-id="1" aria-label="Add Studio ANC Wireless Headphones to wishlist" aria-pressed="false" onclick="toggleWishlist(1)">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </button>
+                <img src="assets/images/product-headphones.svg" class="card-img-top product-img" alt="Studio ANC Wireless Headphones">
+              </div>
+              <div class="card-body d-flex flex-column">
+                <span class="product-category">Electronics</span>
+                <h3 class="product-title card-title">Studio ANC Wireless Headphones</h3>
+                <p class="product-desc card-text">Active noise cancellation with 40-hour wireless playback and fast USB-C charging.</p>
+                <div class="product-price-row mb-3">
+                  <span class="product-price">$189.00</span>
+                  <button type="button" class="btn-quick-link" onclick="openQuickView(1)">Quick View</button>
+                </div>
+                <div class="product-card-actions mt-auto">
+                  <button type="button" class="btn btn-brand btn-sm flex-grow-1" onclick="addToCart(1)">Add to Cart</button>
+                  <button type="button" class="btn btn-outline-neutral btn-sm" onclick="buyNow(1)">Buy Now</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3 product-col" data-id="2" data-category="Electronics" data-price="229" data-name="Chrono Minimalist Smartwatch">
+            <article class="card product-card h-100">
+              <div class="product-img-wrap">
+                <button type="button" class="wishlist-toggle-btn" data-wishlist-id="2" aria-label="Add Chrono Minimalist Smartwatch to wishlist" aria-pressed="false" onclick="toggleWishlist(2)">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </button>
+                <img src="assets/images/product-smartwatch.svg" class="card-img-top product-img" alt="Chrono Minimalist Smartwatch">
+              </div>
+              <div class="card-body d-flex flex-column">
+                <span class="product-category">Electronics</span>
+                <h3 class="product-title card-title">Chrono Minimalist Smartwatch</h3>
+                <p class="product-desc card-text">Anodized aluminum case, AMOLED always-on display, and 7-day fitness tracking.</p>
+                <div class="product-price-row mb-3">
+                  <span class="product-price">$229.00</span>
+                  <button type="button" class="btn-quick-link" onclick="openQuickView(2)">Quick View</button>
+                </div>
+                <div class="product-card-actions mt-auto">
+                  <button type="button" class="btn btn-brand btn-sm flex-grow-1" onclick="addToCart(2)">Add to Cart</button>
+                  <button type="button" class="btn btn-outline-neutral btn-sm" onclick="buyNow(2)">Buy Now</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3 product-col" data-id="3" data-category="Fashion" data-price="88" data-name="Tailored Cotton Overshirt">
+            <article class="card product-card h-100">
+              <div class="product-img-wrap">
+                <span class="product-badge product-badge-offer">10% Off</span>
+                <button type="button" class="wishlist-toggle-btn" data-wishlist-id="3" aria-label="Add Tailored Cotton Overshirt to wishlist" aria-pressed="false" onclick="toggleWishlist(3)">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </button>
+                <img src="assets/images/product-jacket.svg" class="card-img-top product-img" alt="Tailored Cotton Overshirt">
+              </div>
+              <div class="card-body d-flex flex-column">
+                <span class="product-category">Fashion</span>
+                <h3 class="product-title card-title">Tailored Cotton Overshirt</h3>
+                <p class="product-desc card-text">Structured organic cotton twill overshirt designed for easy seasonal layering.</p>
+                <div class="product-price-row mb-3">
+                  <span class="product-price">$88.00</span>
+                  <button type="button" class="btn-quick-link" onclick="openQuickView(3)">Quick View</button>
+                </div>
+                <div class="product-card-actions mt-auto">
+                  <button type="button" class="btn btn-brand btn-sm flex-grow-1" onclick="addToCart(3)">Add to Cart</button>
+                  <button type="button" class="btn btn-outline-neutral btn-sm" onclick="buyNow(3)">Buy Now</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3 product-col" data-id="4" data-category="Fashion" data-price="134" data-name="Court Low Leather Sneakers">
+            <article class="card product-card h-100">
+              <div class="product-img-wrap">
+                <button type="button" class="wishlist-toggle-btn" data-wishlist-id="4" aria-label="Add Court Low Leather Sneakers to wishlist" aria-pressed="false" onclick="toggleWishlist(4)">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </button>
+                <img src="assets/images/product-sneakers.svg" class="card-img-top product-img" alt="Court Low Leather Sneakers">
+              </div>
+              <div class="card-body d-flex flex-column">
+                <span class="product-category">Fashion</span>
+                <h3 class="product-title card-title">Court Low Leather Sneakers</h3>
+                <p class="product-desc card-text">Full-grain off-white leather uppers paired with stitched natural gum rubber soles.</p>
+                <div class="product-price-row mb-3">
+                  <span class="product-price">$134.00</span>
+                  <button type="button" class="btn-quick-link" onclick="openQuickView(4)">Quick View</button>
+                </div>
+                <div class="product-card-actions mt-auto">
+                  <button type="button" class="btn btn-brand btn-sm flex-grow-1" onclick="addToCart(4)">Add to Cart</button>
+                  <button type="button" class="btn btn-outline-neutral btn-sm" onclick="buyNow(4)">Buy Now</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3 product-col" data-id="5" data-category="Home & Living" data-price="112" data-name="Cordless Opal Table Lamp">
+            <article class="card product-card h-100">
+              <div class="product-img-wrap">
+                <span class="product-badge product-badge-offer">20% Off</span>
+                <button type="button" class="wishlist-toggle-btn" data-wishlist-id="5" aria-label="Add Cordless Opal Table Lamp to wishlist" aria-pressed="false" onclick="toggleWishlist(5)">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </button>
+                <img src="assets/images/product-lamp.svg" class="card-img-top product-img" alt="Cordless Opal Table Lamp">
+              </div>
+              <div class="card-body d-flex flex-column">
+                <span class="product-category">Home &amp; Living</span>
+                <h3 class="product-title card-title">Cordless Opal Table Lamp</h3>
+                <p class="product-desc card-text">Brushed brass base and frosted opal diffuser with touch-controlled warm dimming.</p>
+                <div class="product-price-row mb-3">
+                  <span class="product-price">$112.00</span>
+                  <button type="button" class="btn-quick-link" onclick="openQuickView(5)">Quick View</button>
+                </div>
+                <div class="product-card-actions mt-auto">
+                  <button type="button" class="btn btn-brand btn-sm flex-grow-1" onclick="addToCart(5)">Add to Cart</button>
+                  <button type="button" class="btn btn-outline-neutral btn-sm" onclick="buyNow(5)">Buy Now</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3 product-col" data-id="6" data-category="Home & Living" data-price="54" data-name="Stoneware Pour-Over Carafe">
+            <article class="card product-card h-100">
+              <div class="product-img-wrap">
+                <button type="button" class="wishlist-toggle-btn" data-wishlist-id="6" aria-label="Add Stoneware Pour-Over Carafe to wishlist" aria-pressed="false" onclick="toggleWishlist(6)">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </button>
+                <img src="assets/images/product-carafe.svg" class="card-img-top product-img" alt="Stoneware Pour-Over Carafe">
+              </div>
+              <div class="card-body d-flex flex-column">
+                <span class="product-category">Home &amp; Living</span>
+                <h3 class="product-title card-title">Stoneware Pour-Over Carafe</h3>
+                <p class="product-desc card-text">Hand-glazed ceramic coffee dripper and server crafted for clean daily brewing.</p>
+                <div class="product-price-row mb-3">
+                  <span class="product-price">$54.00</span>
+                  <button type="button" class="btn-quick-link" onclick="openQuickView(6)">Quick View</button>
+                </div>
+                <div class="product-card-actions mt-auto">
+                  <button type="button" class="btn btn-brand btn-sm flex-grow-1" onclick="addToCart(6)">Add to Cart</button>
+                  <button type="button" class="btn btn-outline-neutral btn-sm" onclick="buyNow(6)">Buy Now</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3 product-col" data-id="7" data-category="Accessories" data-price="118" data-name="Waxed Canvas Commuter Pack">
+            <article class="card product-card h-100">
+              <div class="product-img-wrap">
+                <button type="button" class="wishlist-toggle-btn" data-wishlist-id="7" aria-label="Add Waxed Canvas Commuter Pack to wishlist" aria-pressed="false" onclick="toggleWishlist(7)">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </button>
+                <img src="assets/images/product-backpack.svg" class="card-img-top product-img" alt="Waxed Canvas Commuter Pack">
+              </div>
+              <div class="card-body d-flex flex-column">
+                <span class="product-category">Accessories</span>
+                <h3 class="product-title card-title">Waxed Canvas Commuter Pack</h3>
+                <p class="product-desc card-text">Water-resistant 16-inch laptop backpack with padded straps and quick-access pockets.</p>
+                <div class="product-price-row mb-3">
+                  <span class="product-price">$118.00</span>
+                  <button type="button" class="btn-quick-link" onclick="openQuickView(7)">Quick View</button>
+                </div>
+                <div class="product-card-actions mt-auto">
+                  <button type="button" class="btn btn-brand btn-sm flex-grow-1" onclick="addToCart(7)">Add to Cart</button>
+                  <button type="button" class="btn btn-outline-neutral btn-sm" onclick="buyNow(7)">Buy Now</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3 product-col" data-id="8" data-category="Accessories" data-price="76" data-name="Tortoiseshell Polarized Frames">
+            <article class="card product-card h-100">
+              <div class="product-img-wrap">
+                <span class="product-badge product-badge-offer">12% Off</span>
+                <button type="button" class="wishlist-toggle-btn" data-wishlist-id="8" aria-label="Add Tortoiseshell Polarized Frames to wishlist" aria-pressed="false" onclick="toggleWishlist(8)">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </button>
+                <img src="assets/images/product-sunglasses.svg" class="card-img-top product-img" alt="Tortoiseshell Polarized Frames">
+              </div>
+              <div class="card-body d-flex flex-column">
+                <span class="product-category">Accessories</span>
+                <h3 class="product-title card-title">Tortoiseshell Polarized Frames</h3>
+                <p class="product-desc card-text">Lightweight plant-acetate sunglasses with UV400 polarized lenses and felt sleeve.</p>
+                <div class="product-price-row mb-3">
+                  <span class="product-price">$76.00</span>
+                  <button type="button" class="btn-quick-link" onclick="openQuickView(8)">Quick View</button>
+                </div>
+                <div class="product-card-actions mt-auto">
+                  <button type="button" class="btn btn-brand btn-sm flex-grow-1" onclick="addToCart(8)">Add to Cart</button>
+                  <button type="button" class="btn btn-outline-neutral btn-sm" onclick="buyNow(8)">Buy Now</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div id="no-products-state" class="empty-state d-none">
+          <p class="mb-2 fw-semibold">No matching products found.</p>
+          <p class="text-secondary mb-3">Try clearing your search query or switching back to all categories.</p>
+          <button type="button" id="reset-catalog-btn" class="btn btn-outline-brand btn-sm">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. PROMOTIONAL SECTION & DISCOUNT CALCULATOR
+         ========================================================= -->
+    <section id="promotions" class="section-block">
+      <div class="container">
+        <div class="promo-shell">
+          <div class="row align-items-center g-4 g-lg-5">
+            <div class="col-12 col-lg-6">
+              <p class="section-eyebrow">Seasonal Offer &amp; Savings Tool</p>
+              <h2 class="section-title">Save up to 25% on curated bundles.</h2>
+              <p class="text-secondary mb-4">
+                Use our instant Discount Calculator to check your final price before adding items to your cart, or apply seasonal code <strong>SAVE15</strong> inside your cart summary for 15% off your order.
+              </p>
+              <div class="d-flex flex-wrap gap-2">
+                <button type="button" class="btn btn-outline-neutral btn-sm promo-preset-btn" data-price="189" data-percent="15">Headphones (15% off)</button>
+                <button type="button" class="btn btn-outline-neutral btn-sm promo-preset-btn" data-price="112" data-percent="20">Opal Lamp (20% off)</button>
+                <button type="button" class="btn btn-outline-neutral btn-sm promo-preset-btn" data-price="229" data-percent="25">Bundle Deal (25% off)</button>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-6">
+              <div class="calculator-card">
+                <h3 class="h5 fw-semibold mb-3">Discount Calculator</h3>
+                <form id="discount-form" novalidate>
+                  <div class="row g-3">
+                    <div class="col-12 col-sm-6">
+                      <label for="discount-price-input" class="form-label">Original Price ($)</label>
+                      <input type="number" id="discount-price-input" class="form-control" min="0.01" step="0.01" value="189" required>
+                      <div class="invalid-feedback">Enter an amount greater than $0.</div>
+                    </div>
+                    <div class="col-12 col-sm-6">
+                      <label for="discount-percent-input" class="form-label">Discount (%)</label>
+                      <input type="number" id="discount-percent-input" class="form-control" min="0" max="100" step="0.5" value="15" required>
+                      <div class="invalid-feedback">Enter a percentage from 0 to 100.</div>
+                    </div>
+                    <div class="col-12">
+                      <button type="submit" class="btn btn-brand w-100">Calculate Discounted Price</button>
+                    </div>
+                  </div>
+                </form>
+
+                <div id="discount-result" class="discount-result-box mt-3" aria-live="polite">
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="text-secondary">Final Price</span>
+                    <strong id="discount-final-value" class="fs-4 text-brand">$160.65</strong>
+                  </div>
+                  <p id="discount-savings-text" class="small text-secondary mb-0 mt-1">
+                    You save $28.35 (15% off $189.00).
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. SHOPPING CART & 9. CHECKOUT SECTION
+         ========================================================= -->
+    <section id="cart" class="section-block section-tinted">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-start">
+          <!-- Shopping Cart Summary -->
+          <div class="col-12 col-lg-7">
+            <div id="cart-summary" class="surface-panel">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                <div>
+                  <p class="section-eyebrow mb-1">Your Bag</p>
+                  <h2 class="h4 fw-bold mb-0">Shopping Cart (<span id="cart-summary-count">0</span>)</h2>
+                </div>
+                <div class="d-flex gap-2">
+                  <button type="button" id="open-cart-drawer-btn" class="btn btn-outline-brand btn-sm">Open Cart Drawer</button>
+                  <button type="button" id="clear-cart-btn" class="btn btn-outline-danger btn-sm d-none">Clear Cart</button>
+                </div>
+              </div>
+
+              <!-- Empty cart state -->
+              <div id="cart-empty-state" class="empty-state my-2">
+                <p class="fw-semibold mb-1">Your shopping cart is currently empty.</p>
+                <p class="text-secondary small mb-3">Add products from the catalog above to calculate totals and proceed to checkout.</p>
+                <a href="#products" class="btn btn-brand btn-sm">Browse Products</a>
+              </div>
+
+              <!-- Cart items table -->
+              <div id="cart-table-wrapper" class="table-responsive d-none">
+                <table class="table align-middle cart-table mb-0">
+                  <thead>
+                    <tr>
+                      <th scope="col">Product</th>
+                      <th scope="col">Unit Price</th>
+                      <th scope="col">Quantity</th>
+                      <th scope="col" class="text-end">Subtotal</th>
+                      <th scope="col" class="text-end">Action</th>
+                    </tr>
+                  </thead>
+                  <tbody id="cart-items-body"></tbody>
+                </table>
+              </div>
+
+              <!-- Promo Code & Totals -->
+              <div id="cart-totals-panel" class="cart-totals-panel mt-4 pt-3 border-top">
+                <div class="row g-2 align-items-end mb-2">
+                  <div class="col-12 col-sm-7">
+                    <label for="cart-promo-input" class="form-label small fw-medium">Promo Code (try <code>SAVE15</code> or <code>WELCOME10</code>)</label>
+                    <input type="text" id="cart-promo-input" class="form-control form-control-sm" placeholder="Enter promo code">
+                  </div>
+                  <div class="col-6 col-sm-3">
+                    <button type="button" id="apply-promo-btn" class="btn btn-outline-brand btn-sm w-100">Apply Code</button>
+                  </div>
+                  <div class="col-6 col-sm-2">
+                    <button type="button" id="remove-promo-btn" class="btn btn-outline-neutral btn-sm w-100 d-none">Remove</button>
+                  </div>
+                </div>
+                <p id="promo-feedback" class="small mb-3 d-none" aria-live="polite"></p>
+
+                <div class="d-flex justify-content-between mb-2">
+                  <span class="text-secondary">Items Subtotal</span>
+                  <span id="cart-subtotal" class="tabular-nums fw-medium">$0.00</span>
+                </div>
+                <div id="cart-discount-row" class="d-flex justify-content-between mb-2 d-none">
+                  <span class="text-secondary">Promo Discount (<span id="cart-promo-label"></span>)</span>
+                  <span id="cart-discount-amount" class="tabular-nums text-brand fw-medium">-$0.00</span>
+                </div>
+                <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                  <span class="fw-bold fs-5">Cart Total</span>
+                  <strong id="cart-total" class="fs-4 tabular-nums text-brand">$0.00</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Checkout Form -->
+          <div class="col-12 col-lg-5" id="checkout">
+            <div class="surface-panel">
+              <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                <div>
+                  <p class="section-eyebrow mb-1">Order Details</p>
+                  <h2 class="h4 fw-bold mb-0">Checkout</h2>
+                </div>
+                <span id="checkout-total-pill" class="demo-tag tabular-nums">Total: $0.00</span>
+              </div>
+              <p class="text-secondary small mb-4">Complete the shipping and payment details below to place your order.</p>
+
+              <form id="checkout-form" novalidate>
+                <div class="mb-3">
+                  <label for="checkout-name" class="form-label">Customer Name <span class="text-danger">*</span></label>
+                  <input type="text" id="checkout-name" name="customerName" class="form-control" placeholder="e.g., Nadia Rahman" required>
+                  <div class="invalid-feedback" id="checkout-name-error">Please enter your full name (at least 2 letters).</div>
+                </div>
+
+                <div class="row g-3 mb-3">
+                  <div class="col-12 col-sm-6">
+                    <label for="checkout-email" class="form-label">Email <span class="text-danger">*</span></label>
+                    <input type="email" id="checkout-email" name="email" class="form-control" placeholder="you@example.com" required>
+                    <div class="invalid-feedback" id="checkout-email-error">Please enter a valid email address.</div>
+                  </div>
+                  <div class="col-12 col-sm-6">
+                    <label for="checkout-phone" class="form-label">Phone Number <span class="text-danger">*</span></label>
+                    <input type="tel" id="checkout-phone" name="phone" class="form-control" placeholder="e.g., 01712345678" required>
+                    <div class="invalid-feedback" id="checkout-phone-error">Please enter a valid phone number (10–15 digits).</div>
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="checkout-address" class="form-label">Shipping Address <span class="text-danger">*</span></label>
+                  <textarea id="checkout-address" name="address" class="form-control" rows="2" placeholder="House, street, area, and city" required></textarea>
+                  <div class="invalid-feedback" id="checkout-address-error">Please enter your shipping address.</div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="checkout-payment" class="form-label">Payment Method <span class="text-danger">*</span></label>
+                  <select id="checkout-payment" name="paymentMethod" class="form-select" required>
+                    <option value="">Select payment method</option>
+                    <option value="card">Credit / Debit Card</option>
+                    <option value="cod">Cash on Delivery</option>
+                    <option value="mobile">Mobile Wallet</option>
+                  </select>
+                  <div class="invalid-feedback" id="checkout-payment-error">Please choose a payment method.</div>
+                </div>
+
+                <div class="mb-4">
+                  <label for="checkout-notes" class="form-label">Delivery Instructions (Optional)</label>
+                  <textarea id="checkout-notes" name="deliveryNotes" class="form-control" rows="2" placeholder="Gate code, preferred delivery window, or drop-off note"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-brand w-100 btn-lg">Place Order</button>
+
+                <div id="checkout-feedback" class="alert mt-3 mb-0 d-none" role="alert" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. CUSTOMER REGISTRATION / LOGIN & 10. CONTACT US
+         ========================================================= -->
+    <section id="account" class="section-block">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <!-- Customer Account UI (Frontend-only) -->
+          <div class="col-12 col-lg-6">
+            <div class="surface-panel h-100">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                <div>
+                  <p class="section-eyebrow mb-1">Member Access</p>
+                  <h2 class="h4 fw-bold mb-0">Customer Account</h2>
+                </div>
+                <span id="account-status-badge" class="demo-tag">Guest Session</span>
+              </div>
+
+              <!-- Signed-in session view -->
+              <div id="account-signed-in-view" class="account-profile-box d-none">
+                <div class="d-flex flex-column gap-2">
+                  <p class="mb-0 small text-muted">Active Local Profile</p>
+                  <h3 id="account-user-name" class="h5 fw-bold mb-0">Member</h3>
+                  <p id="account-user-email" class="text-secondary small mb-3"></p>
+                  <div class="d-flex flex-wrap gap-2">
+                    <button type="button" id="view-wishlist-from-account" class="btn btn-outline-brand btn-sm">View Saved Wishlist</button>
+                    <button type="button" id="logout-btn" class="btn btn-outline-danger btn-sm">Sign Out</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Auth tabs & forms -->
+              <div id="account-auth-forms">
+                <ul class="nav nav-pills account-tabs mb-4" id="account-tab-list" role="tablist">
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="login-tab-btn" type="button" role="tab" aria-selected="true" data-account-tab="login">Sign In</button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="register-tab-btn" type="button" role="tab" aria-selected="false" data-account-tab="register">Create Account</button>
+                  </li>
+                </ul>
+
+                <!-- Sign In Form -->
+                <form id="login-form" novalidate>
+                  <div class="mb-3">
+                    <label for="login-email" class="form-label">Email Address</label>
+                    <input type="email" id="login-email" class="form-control" placeholder="member@example.com" required>
+                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                  </div>
+                  <div class="mb-3">
+                    <label for="login-password" class="form-label">Password</label>
+                    <input type="password" id="login-password" class="form-control" placeholder="Minimum 6 characters" minlength="6" required>
+                    <div class="invalid-feedback">Password must be at least 6 characters long.</div>
+                  </div>
+                  <button type="submit" class="btn btn-brand w-100">Sign In</button>
+                  <div id="login-feedback" class="alert mt-3 mb-0 d-none" role="alert" aria-live="polite"></div>
+                </form>
+
+                <!-- Registration Form -->
+                <form id="register-form" class="d-none" novalidate>
+                  <div class="mb-3">
+                    <label for="register-name" class="form-label">Full Name</label>
+                    <input type="text" id="register-name" class="form-control" placeholder="Your full name" required>
+                    <div class="invalid-feedback">Please enter your full name (at least 2 characters).</div>
+                  </div>
+                  <div class="mb-3">
+                    <label for="register-email" class="form-label">Email Address</label>
+                    <input type="email" id="register-email" class="form-control" placeholder="you@example.com" required>
+                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                  </div>
+                  <div class="row g-3 mb-3">
+                    <div class="col-12 col-sm-6">
+                      <label for="register-password" class="form-label">Password</label>
+                      <input type="password" id="register-password" class="form-control" placeholder="Min. 6 characters" minlength="6" required>
+                      <div class="invalid-feedback">Minimum 6 characters required.</div>
+                    </div>
+                    <div class="col-12 col-sm-6">
+                      <label for="register-confirm" class="form-label">Confirm Password</label>
+                      <input type="password" id="register-confirm" class="form-control" placeholder="Repeat password" minlength="6" required>
+                      <div class="invalid-feedback">Passwords must match.</div>
+                    </div>
+                  </div>
+                  <button type="submit" class="btn btn-brand w-100">Create Account</button>
+                  <div id="register-feedback" class="alert mt-3 mb-0 d-none" role="alert" aria-live="polite"></div>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Us Section -->
+          <div class="col-12 col-lg-6" id="contact">
+            <div class="surface-panel h-100">
+              <p class="section-eyebrow mb-1">Customer Care</p>
+              <h2 class="h4 fw-bold mb-2">Contact Us</h2>
+              <p class="text-secondary small mb-4">Questions about sizing, shipping timelines, or bulk orders? Reach our team directly.</p>
+
+              <div class="contact-meta-grid mb-4">
+                <div class="contact-meta-item">
+                  <span class="contact-meta-label">Email</span>
+                  <a href="mailto:support@shopease-store.example" class="contact-meta-value">support@shopease-store.example</a>
+                </div>
+                <div class="contact-meta-item">
+                  <span class="contact-meta-label">Support Hours</span>
+                  <span class="contact-meta-value">Sun–Thu, 9:00 AM – 6:00 PM</span>
+                </div>
+              </div>
+
+              <form id="contact-form" novalidate>
+                <div class="row g-3 mb-3">
+                  <div class="col-12 col-sm-6">
+                    <label for="contact-name" class="form-label">Your Name</label>
+                    <input type="text" id="contact-name" class="form-control" placeholder="Full name" required>
+                    <div class="invalid-feedback">Please enter your name (at least 2 characters).</div>
+                  </div>
+                  <div class="col-12 col-sm-6">
+                    <label for="contact-email" class="form-label">Email Address</label>
+                    <input type="email" id="contact-email" class="form-control" placeholder="you@example.com" required>
+                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                  </div>
+                </div>
+                <div class="mb-3">
+                  <label for="contact-message" class="form-label">Message</label>
+                  <textarea id="contact-message" class="form-control" rows="3" placeholder="How can we help you?" required></textarea>
+                  <div class="invalid-feedback">Please enter at least 5 characters.</div>
+                </div>
+                <button type="submit" class="btn btn-outline-brand w-100">Send Inquiry</button>
+                <div id="contact-feedback" class="alert mt-3 mb-0 d-none" role="alert" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       11. FOOTER (Includes Newsletter Subscription)
+       ========================================================= -->
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a class="brand-logo footer-brand" href="#hero">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+              </svg>
+            </span>
+            <span class="brand-name">ShopEase</span>
+          </a>
+          <p class="footer-copy mt-3">
+            Modern everyday essentials curated for durability, comfort, and timeless design.
+          </p>
+
+          <form id="newsletter-form" class="newsletter-form mt-4" novalidate>
+            <label for="newsletter-email" class="footer-heading d-block mb-2">Newsletter</label>
+            <div class="d-flex flex-column flex-sm-row gap-2">
+              <input type="email" id="newsletter-email" class="form-control form-control-sm newsletter-input" placeholder="Enter your email" required>
+              <button type="submit" class="btn btn-brand btn-sm flex-shrink-0">Subscribe</button>
+            </div>
+            <p id="newsletter-feedback" class="small mt-2 mb-0 d-none" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links list-unstyled">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#featured">Featured</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#promotions">Discount Calculator</a></li>
+            <li><a href="#cart">Shopping Cart</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Categories</h3>
+          <ul class="footer-links list-unstyled">
+            <li><a href="#products" data-footer-category="Electronics">Electronics</a></li>
+            <li><a href="#products" data-footer-category="Fashion">Fashion</a></li>
+            <li><a href="#products" data-footer-category="Home & Living">Home &amp; Living</a></li>
+            <li><a href="#products" data-footer-category="Accessories">Accessories</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-links list-unstyled">
+            <li><a href="mailto:support@shopease-store.example">support@shopease-store.example</a></li>
+            <li><span>+880 1700-000000</span></li>
+            <li><span>Dhaka, Bangladesh</span></li>
+          </ul>
+          <div class="social-links mt-3" aria-label="Social links">
+            <a href="#contact" aria-label="ShopEase Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#contact" aria-label="ShopEase Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a href="#contact" aria-label="ShopEase LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2026 ShopEase. All rights reserved.</p>
+        <p class="mb-0">Built with HTML5, CSS3, Bootstrap 5 &amp; Vanilla JavaScript.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       GLOBAL FEEDBACK SYSTEM: DRAWERS, MODALS, CONFIRM, TOASTS
+       ========================================================= -->
+
+  <!-- Shared Drawer Backdrop -->
+  <div id="se-drawer-backdrop" class="se-backdrop" hidden></div>
+
+  <!-- Shopping Cart Side Drawer -->
+  <aside id="se-cart-drawer" class="se-drawer" role="dialog" aria-modal="true" aria-labelledby="se-cart-drawer-title" tabindex="-1" hidden>
+    <div class="se-drawer-header">
+      <div>
+        <p class="section-eyebrow mb-1">Your Bag</p>
+        <h2 id="se-cart-drawer-title" class="h5 fw-bold mb-0">Shopping Cart (<span id="drawer-cart-count">0</span>)</h2>
+      </div>
+      <button type="button" class="se-icon-close" data-close-drawer="se-cart-drawer" aria-label="Close shopping cart drawer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div id="drawer-cart-body" class="se-drawer-body"></div>
+
+    <div class="se-drawer-footer">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <span class="text-secondary fw-medium">Estimated Total</span>
+        <strong id="drawer-cart-total" class="fs-5 tabular-nums text-brand">$0.00</strong>
+      </div>
+      <div class="d-grid gap-2">
+        <button type="button" id="drawer-checkout-btn" class="btn btn-brand">Proceed to Checkout</button>
+        <button type="button" id="drawer-clear-btn" class="btn btn-outline-danger btn-sm d-none">Clear Cart</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Wishlist Side Drawer -->
+  <aside id="se-wishlist-drawer" class="se-drawer" role="dialog" aria-modal="true" aria-labelledby="se-wishlist-drawer-title" tabindex="-1" hidden>
+    <div class="se-drawer-header">
+      <div>
+        <p class="section-eyebrow mb-1">Saved Items</p>
+        <h2 id="se-wishlist-drawer-title" class="h5 fw-bold mb-0">Wishlist (<span id="drawer-wishlist-count">0</span>)</h2>
+      </div>
+      <button type="button" class="se-icon-close" data-close-drawer="se-wishlist-drawer" aria-label="Close wishlist drawer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div id="drawer-wishlist-body" class="se-drawer-body"></div>
+
+    <div class="se-drawer-footer">
+      <button type="button" id="drawer-clear-wishlist-btn" class="btn btn-outline-danger btn-sm w-100 d-none">Clear Wishlist</button>
+    </div>
+  </aside>
+
+  <!-- Reusable Global Modal (Quick View, Order Confirmation, etc.) -->
+  <div id="se-modal-backdrop" class="se-backdrop se-backdrop-modal" hidden></div>
+  <div id="se-modal" class="se-modal" role="dialog" aria-modal="true" aria-labelledby="se-modal-title" tabindex="-1" hidden>
+    <div class="se-modal-dialog">
+      <div class="se-modal-header">
+        <div>
+          <p id="se-modal-eyebrow" class="section-eyebrow mb-1"></p>
+          <h2 id="se-modal-title" class="h5 fw-bold mb-0"></h2>
+        </div>
+        <button type="button" id="se-modal-close-btn" class="se-icon-close" aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div id="se-modal-body" class="se-modal-body"></div>
+      <div id="se-modal-footer" class="se-modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Reusable Confirmation Dialog (Destructive Actions) -->
+  <div id="se-confirm-backdrop" class="se-backdrop se-backdrop-confirm" hidden></div>
+  <div id="se-confirm-dialog" class="se-confirm" role="alertdialog" aria-modal="true" aria-labelledby="se-confirm-title" aria-describedby="se-confirm-message" tabindex="-1" hidden>
+    <div class="se-confirm-dialog">
+      <div class="se-confirm-icon" id="se-confirm-icon" aria-hidden="true"></div>
+      <h2 id="se-confirm-title" class="h5 fw-bold mb-2">Confirm Action</h2>
+      <p id="se-confirm-message" class="text-secondary small mb-4"></p>
+      <div class="d-flex justify-content-end gap-2">
+        <button type="button" id="se-confirm-cancel-btn" class="btn btn-outline-neutral">Cancel</button>
+        <button type="button" id="se-confirm-ok-btn" class="btn btn-danger">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Global Toast Notification Region -->
+  <div id="se-toast-region" class="se-toast-region" aria-live="polite" aria-atomic="false"></div>
+
+  <!-- Bootstrap 5 JS Bundle (Official CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- External Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

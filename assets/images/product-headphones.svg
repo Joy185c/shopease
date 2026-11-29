@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Studio ANC Wireless Headphones">
+  <defs>
+    <radialGradient id="studioBg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FBFBF9"/>
+      <stop offset="100%" stop-color="#ECEAE4"/>
+    </radialGradient>
+    <linearGradient id="bandGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3F3F46"/>
+      <stop offset="50%" stop-color="#27272A"/>
+      <stop offset="100%" stop-color="#18181B"/>
+    </linearGradient>
+    <linearGradient id="metalTrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E4E4E7"/>
+      <stop offset="100%" stop-color="#A1A1AA"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#studioBg)"/>
+  <ellipse cx="300" cy="482" rx="145" ry="20" fill="#18181B" fill-opacity="0.1"/>
+  <!-- Headband -->
+  <path d="M168 310 C168 128, 432 128, 432 310" fill="none" stroke="url(#bandGrad)" stroke-width="28" stroke-linecap="round"/>
+  <path d="M192 250 C215 156, 385 156, 408 250" fill="none" stroke="#52525B" stroke-width="6" stroke-linecap="round"/>
+  <!-- Brushed Aluminum Yokes -->
+  <rect x="155" y="294" width="16" height="58" rx="8" fill="url(#metalTrim)"/>
+  <rect x="429" y="294" width="16" height="58" rx="8" fill="url(#metalTrim)"/>
+  <!-- Left Earcup -->
+  <rect x="128" y="330" width="66" height="122" rx="33" fill="url(#bandGrad)"/>
+  <rect x="176" y="340" width="26" height="102" rx="13" fill="#3F3F46"/>
+  <circle cx="154" cy="391" r="14" fill="none" stroke="#71717A" stroke-width="2"/>
+  <!-- Right Earcup -->
+  <rect x="406" y="330" width="66" height="122" rx="33" fill="url(#bandGrad)"/>
+  <rect x="398" y="340" width="26" height="102" rx="13" fill="#3F3F46"/>
+  <circle cx="446" cy="391" r="14" fill="none" stroke="#71717A" stroke-width="2"/>
+  <!-- Subtle LED Dot -->
+  <circle cx="446" cy="430" r="3" fill="#10B981"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Waxed Canvas Commuter Pack">
+  <defs>
+    <radialGradient id="studioBg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FBFBF9"/>
+      <stop offset="100%" stop-color="#ECEAE4"/>
+    </radialGradient>
+    <linearGradient id="canvasPack" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3F3F46"/>
+      <stop offset="100%" stop-color="#222226"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#studioBg)"/>
+  <ellipse cx="300" cy="500" rx="132" ry="18" fill="#18181B" fill-opacity="0.1"/>
+  <!-- Top Grab Handle -->
+  <path d="M262 128 C262 96, 338 96, 338 128" fill="none" stroke="#18181B" stroke-width="16" stroke-linecap="round"/>
+  <!-- Main Pack Body -->
+  <rect x="186" y="132" width="228" height="348" rx="40" fill="url(#canvasPack)"/>
+  <!-- Top Flap Seam -->
+  <path d="M186 228 C240 250, 360 250, 414 228" fill="none" stroke="#52525B" stroke-width="3"/>
+  <!-- Front Zip Pocket -->
+  <rect x="212" y="294" width="176" height="144" rx="22" fill="#2E2E33" stroke="#52525B" stroke-width="2"/>
+  <line x1="232" y1="322" x2="368" y2="322" stroke="#18181B" stroke-width="5" stroke-linecap="round"/>
+  <rect x="342" y="317" width="16" height="10" rx="3" fill="#A1A1AA"/>
+  <!-- Leather/Brand Patch -->
+  <rect x="276" y="256" width="48" height="22" rx="4" fill="#0F5132"/>
+</svg>
