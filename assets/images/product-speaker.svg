@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Mono Portable Bluetooth Speaker">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#FBFBF9"/><stop offset="100%" stop-color="#ECEAE4"/></radialGradient>
+    <linearGradient id="mesh" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4A554C"/><stop offset="100%" stop-color="#272E28"/></linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="480" rx="164" ry="20" fill="#18181B" fill-opacity="0.1"/>
+  <!-- Carry Loop -->
+  <path d="M446 216 C484 216, 488 286, 446 286" fill="none" stroke="#9C7A54" stroke-width="12" stroke-linecap="round"/>
+  <!-- Speaker Body -->
+  <rect x="136" y="190" width="328" height="260" rx="48" fill="url(#mesh)"/>
+  <rect x="156" y="210" width="288" height="220" rx="34" fill="none" stroke="#626F64" stroke-width="3" stroke-dasharray="6 8"/>
+  <!-- Top Control Strip -->
+  <rect x="220" y="176" width="160" height="24" rx="12" fill="#18181B"/>
+  <circle cx="256" cy="188" r="4" fill="#A1A1AA"/>
+  <circle cx="300" cy="188" r="5" fill="#10B981"/>
+  <circle cx="344" cy="188" r="4" fill="#A1A1AA"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Walnut Desk Organizer Tray">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#FBFBF9"/><stop offset="100%" stop-color="#ECEAE4"/></radialGradient>
+    <linearGradient id="walnut" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7C4D2B"/><stop offset="100%" stop-color="#4A2B16"/></linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="436" rx="206" ry="22" fill="#18181B" fill-opacity="0.12"/>
+  <!-- Outer Tray -->
+  <rect x="92" y="214" width="416" height="200" rx="26" fill="url(#walnut)"/>
+  <!-- Carved Compartments -->
+  <rect x="114" y="236" width="218" height="156" rx="14" fill="#3D2210"/>
+  <rect x="348" y="236" width="138" height="72" rx="12" fill="#3D2210"/>
+  <rect x="348" y="320" width="138" height="72" rx="12" fill="#3D2210"/>
+  <!-- Minimalist Pen & Brass Clip Inside -->
+  <rect x="136" y="294" width="174" height="14" rx="7" fill="#D4D4D8"/>
+  <rect x="292" y="294" width="18" height="14" rx="3" fill="#0F5132"/>
+  <circle cx="417" cy="272" r="18" fill="#B9965B" fill-opacity="0.85"/>
+</svg>

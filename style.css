@@ -121,6 +121,50 @@ ul {
 /* ==========================================================================
    ID Selectors (Major Structural Landmarks)
    ========================================================================== */
+/* ==========================================================================
+   Announcement Bar & Header
+   ========================================================================== */
+.announcement-bar {
+  background-color: var(--bg-dark);
+  color: var(--text-on-dark);
+  font-size: 0.8125rem;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.announcement-text {
+  color: #e4e4e7;
+}
+
+.announcement-action-btn {
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: background-color var(--transition-base), border-color var(--transition-base);
+}
+
+.announcement-action-btn:hover {
+  background-color: var(--brand-primary);
+  border-color: var(--brand-primary);
+}
+
+.announcement-link {
+  color: #a7f3d0;
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.announcement-link:hover {
+  color: #ffffff;
+}
+
 #site-header {
   background-color: rgba(250, 249, 246, 0.94);
   backdrop-filter: blur(8px);
@@ -236,6 +280,44 @@ ul {
 
 .cart-badge.badge-neutral {
   background-color: var(--text-primary);
+}
+
+.btn-profile-icon {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  transition: border-color var(--transition-base), background-color var(--transition-base), color var(--transition-base);
+}
+
+.btn-profile-icon:hover {
+  border-color: var(--brand-primary);
+  background-color: var(--brand-soft);
+  color: var(--brand-primary);
+}
+
+.btn-profile-icon.is-signed-in {
+  border-color: var(--brand-primary);
+  background-color: var(--brand-soft);
+  color: var(--brand-primary);
+}
+
+.profile-status-dot {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #16a34a;
+  border: 1.5px solid #ffffff;
 }
 
 .navbar-toggler {
@@ -413,9 +495,9 @@ ul {
 }
 
 .hero-banner-img {
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
+width: 100%;
+height: auto;
+object-fit: contain;
 }
 
 /* ==========================================================================
@@ -1533,10 +1615,156 @@ ul {
   }
 
   .se-toast-region {
-    top: auto;
-    bottom: 16px;
-    right: 16px;
-    left: 16px;
+    top: 72px;
+    bottom: auto;
+    right: 12px;
+    left: 12px;
     width: auto;
+  }
+}
+
+/* ==========================================================================
+   Compact Product Card Details, Newsletter & Global Floating Cart Button
+   ========================================================================== */
+.product-card-compact .product-img-wrap {
+  aspect-ratio: 4 / 3;
+}
+
+.product-card-compact .card-body {
+  padding: 16px;
+}
+
+.product-meta-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.product-status-text {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--brand-primary);
+}
+
+.product-status-text.is-low {
+  color: var(--accent-offer);
+}
+
+.product-rating-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.product-rating-star {
+  color: #d97706;
+}
+
+.product-card-compact .product-title {
+  font-size: 0.96875rem;
+  margin-bottom: 6px;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.product-card-compact .product-desc {
+  font-size: 0.8125rem;
+  margin-bottom: 12px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.product-price-group {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.product-price-old {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  text-decoration: line-through;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Newsletter Band */
+.newsletter-section {
+  padding: 56px 0;
+}
+
+.newsletter-band {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Global Floating Cart Button */
+.floating-cart-btn {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1030;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 12px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-pill);
+  background-color: var(--brand-primary);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.9375rem;
+  box-shadow: 0 10px 28px rgba(15, 81, 50, 0.28);
+  cursor: pointer;
+  transition: transform var(--transition-base), background-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.floating-cart-btn:hover {
+  background-color: var(--brand-primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(15, 81, 50, 0.34);
+}
+
+.floating-cart-btn:active {
+  transform: translateY(0);
+}
+
+.floating-cart-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 6px;
+  border-radius: var(--radius-pill);
+  background-color: #ffffff;
+  color: var(--brand-primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 575.98px) {
+  .newsletter-band {
+    padding: 20px;
+  }
+
+  .floating-cart-btn {
+    right: 16px;
+    bottom: 16px;
+    min-height: 48px;
+    padding: 10px 14px;
   }
 }

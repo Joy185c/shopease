@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Insulated Matte Steel Bottle">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#FBFBF9"/><stop offset="100%" stop-color="#ECEAE4"/></radialGradient>
+    <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#0B3D25"/><stop offset="42%" stop-color="#156B43"/><stop offset="100%" stop-color="#082E1C"/></linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="516" rx="92" ry="14" fill="#18181B" fill-opacity="0.12"/>
+  <!-- Loop Cap -->
+  <path d="M276 92 C276 70, 324 70, 324 92" fill="none" stroke="#27272A" stroke-width="10" stroke-linecap="round"/>
+  <rect x="258" y="92" width="84" height="44" rx="10" fill="#27272A"/>
+  <!-- Steel Neck Collar -->
+  <rect x="262" y="136" width="76" height="20" fill="#D4D4D8"/>
+  <!-- Body -->
+  <path d="M262 156 C244 176, 224 202, 224 236 L224 476 C224 494, 240 504, 258 504 L342 504 C360 504, 376 494, 376 476 L376 236 C376 202, 356 176, 338 156 Z" fill="url(#bottle)"/>
+  <!-- Highlight Strip -->
+  <rect x="252" y="220" width="12" height="240" rx="6" fill="#FFFFFF" fill-opacity="0.12"/>
+</svg>

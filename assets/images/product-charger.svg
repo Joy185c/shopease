@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Arc 65W GaN Fast Charger">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#FBFBF9"/><stop offset="100%" stop-color="#ECEAE4"/></radialGradient>
+    <linearGradient id="brick" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3F3F46"/><stop offset="100%" stop-color="#18181B"/></linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="482" rx="126" ry="18" fill="#18181B" fill-opacity="0.1"/>
+  <!-- Prongs -->
+  <rect x="242" y="138" width="14" height="58" rx="4" fill="#D4D4D8"/>
+  <rect x="344" y="138" width="14" height="58" rx="4" fill="#D4D4D8"/>
+  <!-- GaN Charger Body -->
+  <rect x="188" y="186" width="224" height="264" rx="34" fill="url(#brick)"/>
+  <rect x="206" y="204" width="188" height="228" rx="22" fill="#27272A"/>
+  <!-- USB-C & USB-A Ports -->
+  <rect x="262" y="294" width="76" height="22" rx="11" fill="#09090B" stroke="#52525B" stroke-width="2"/>
+  <rect x="262" y="336" width="76" height="22" rx="11" fill="#09090B" stroke="#52525B" stroke-width="2"/>
+  <rect x="256" y="378" width="88" height="24" rx="6" fill="#09090B" stroke="#0F5132" stroke-width="2"/>
+  <circle cx="300" cy="250" r="5" fill="#10B981"/>
+</svg>

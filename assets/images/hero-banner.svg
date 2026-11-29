@@ -27,15 +27,12 @@
     </filter>
   </defs>
 
-  <!-- Travertine Stone Backdrop -->
   <rect width="800" height="600" fill="url(#stoneBg)"/>
   <polygon points="0,0 520,0 260,600 0,600" fill="url(#sunBeam)"/>
 
-  <!-- Architectural Pedestal Blocks -->
   <rect x="72" y="390" width="656" height="140" rx="16" fill="#DDD7CC"/>
   <rect x="72" y="390" width="656" height="6" rx="3" fill="#EAE5DC"/>
 
-  <!-- Left: Folded Linen Apparel Stack -->
   <g filter="url(#softShadow)">
     <rect x="115" y="302" width="180" height="44" rx="10" fill="#4B584E"/>
     <rect x="122" y="346" width="174" height="44" rx="10" fill="#D9D3C7"/>
@@ -43,7 +40,6 @@
     <line x1="145" y1="324" x2="265" y2="324" stroke="#39443B" stroke-width="2" stroke-dasharray="4 4"/>
   </g>
 
-  <!-- Center-Left: Cordless Brass & Opal Lamp -->
   <g filter="url(#softShadow)">
     <rect x="332" y="370" width="96" height="20" rx="10" fill="url(#brassGrad)"/>
     <rect x="373" y="246" width="14" height="126" fill="url(#brassGrad)"/>
@@ -51,7 +47,6 @@
     <ellipse cx="380" cy="246" rx="68" ry="8" fill="#E8E4DA"/>
   </g>
 
-  <!-- Center-Right: Ceramic Carafe -->
   <g filter="url(#softShadow)">
     <path d="M492 260 L558 260 L574 376 C575 385, 567 390, 558 390 L492 390 C483 390, 475 385, 476 376 Z" fill="url(#clayGrad)"/>
     <path d="M558 282 C586 282, 590 340, 566 350" fill="none" stroke="#C8BEB0" stroke-width="10" stroke-linecap="round"/>
@@ -59,7 +54,6 @@
     <ellipse cx="525" cy="222" rx="43" ry="7" fill="#C4BBB0"/>
   </g>
 
-  <!-- Right: Studio Headphones on Stand -->
   <g filter="url(#softShadow)">
     <rect x="618" y="376" width="72" height="14" rx="7" fill="#27272A"/>
     <rect x="651" y="210" width="6" height="168" fill="#52525B"/>
@@ -70,7 +64,6 @@
     <rect x="690" y="264" width="12" height="42" rx="6" fill="#0F5132"/>
   </g>
 
-  <!-- Foreground Minimalist Watch -->
   <g filter="url(#softShadow)" transform="translate(260, 430)">
     <rect x="0" y="16" width="120" height="22" rx="11" fill="#0F5132"/>
     <circle cx="60" cy="27" r="24" fill="#D4D4D8"/>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Merino Crewneck Knit Sweater">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#FBFBF9"/><stop offset="100%" stop-color="#ECEAE4"/></radialGradient>
+    <linearGradient id="knit" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#B8A99A"/><stop offset="100%" stop-color="#8C7B6B"/></linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="500" rx="154" ry="16" fill="#18181B" fill-opacity="0.08"/>
+  <path d="M210 144 L106 236 L142 430 L196 422 L202 248 L202 468 L398 468 L398 248 L404 422 L458 430 L494 236 L390 144 L344 134 C328 168, 272 168, 256 134 Z" fill="url(#knit)"/>
+  <!-- Crewneck Ribbing -->
+  <path d="M252 134 C268 182, 332 182, 348 134" fill="none" stroke="#6E5F50" stroke-width="14" stroke-linecap="round"/>
+  <!-- Hem & Cuff Ribbing -->
+  <rect x="202" y="446" width="196" height="22" fill="#7D6C5C"/>
+  <rect x="139" y="410" width="56" height="18" transform="rotate(-8 139 410)" fill="#7D6C5C"/>
+  <rect x="405" y="402" width="56" height="18" transform="rotate(8 405 402)" fill="#7D6C5C"/>
+</svg>

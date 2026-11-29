@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Woven Waffle Linen Throw">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#FBFBF9"/><stop offset="100%" stop-color="#ECEAE4"/></radialGradient>
+    <linearGradient id="linen" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#DDD4C6"/><stop offset="100%" stop-color="#C2B6A3"/></linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="462" rx="190" ry="20" fill="#18181B" fill-opacity="0.1"/>
+  <!-- Folded Blanket Stack -->
+  <rect x="128" y="328" width="344" height="106" rx="22" fill="#B5A894"/>
+  <rect x="128" y="256" width="344" height="96" rx="22" fill="url(#linen)"/>
+  <rect x="148" y="186" width="304" height="90" rx="22" fill="#E8E1D5"/>
+  <!-- Waffle Grid Lines -->
+  <path d="M170 212 H430 M170 236 H430 M152 292 H448 M152 318 H448" stroke="#C7BBA8" stroke-width="2" stroke-dasharray="6 6"/>
+  <!-- Fringe Tassels -->
+  <path d="M150 434 V452 M176 434 V452 M202 434 V452 M228 434 V452 M254 434 V452 M280 434 V452 M306 434 V452 M332 434 V452 M358 434 V452 M384 434 V452 M410 434 V452 M436 434 V452" stroke="#A69883" stroke-width="4" stroke-linecap="round"/>
+</svg>

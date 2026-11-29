@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Modular Tech Travel Organizer">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#FBFBF9"/><stop offset="100%" stop-color="#ECEAE4"/></radialGradient>
+    <linearGradient id="nylon" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3F3F46"/><stop offset="100%" stop-color="#27272A"/></linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="456" rx="194" ry="20" fill="#18181B" fill-opacity="0.1"/>
+  <!-- Side Carry Loop -->
+  <path d="M466 286 C500 286, 500 340, 466 340" fill="none" stroke="#18181B" stroke-width="12" stroke-linecap="round"/>
+  <!-- Tech Pouch Shell -->
+  <rect x="122" y="200" width="356" height="234" rx="34" fill="url(#nylon)"/>
+  <!-- Zipper Seam & Pull -->
+  <line x1="128" y1="264" x2="472" y2="264" stroke="#18181B" stroke-width="7"/>
+  <rect x="404" y="256" width="24" height="16" rx="4" fill="#D4D4D8"/>
+  <!-- Front Quick Pocket -->
+  <rect x="150" y="290" width="300" height="114" rx="16" fill="#323237" stroke="#52525B" stroke-width="2"/>
+  <rect x="272" y="336" width="56" height="22" rx="4" fill="#0F5132"/>
+</svg>

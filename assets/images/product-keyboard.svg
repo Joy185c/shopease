@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Tactile Wireless Mechanical Keyboard">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#FBFBF9"/><stop offset="100%" stop-color="#ECEAE4"/></radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="434" rx="210" ry="20" fill="#18181B" fill-opacity="0.1"/>
+  <!-- Aluminum Chassis -->
+  <rect x="86" y="206" width="428" height="202" rx="18" fill="#D4D4D8" stroke="#A1A1AA" stroke-width="3"/>
+  <rect x="100" y="220" width="400" height="174" rx="10" fill="#27272A"/>
+  <!-- Keycap Rows -->
+  <g fill="#F4F4F5">
+    <rect x="112" y="232" width="32" height="26" rx="5" fill="#0F5132"/>
+    <rect x="150" y="232" width="28" height="26" rx="5"/><rect x="184" y="232" width="28" height="26" rx="5"/>
+    <rect x="218" y="232" width="28" height="26" rx="5"/><rect x="252" y="232" width="28" height="26" rx="5"/>
+    <rect x="286" y="232" width="28" height="26" rx="5"/><rect x="320" y="232" width="28" height="26" rx="5"/>
+    <rect x="354" y="232" width="28" height="26" rx="5"/><rect x="388" y="232" width="28" height="26" rx="5"/>
+    <rect x="422" y="232" width="66" height="26" rx="5" fill="#A1A1AA"/>
+  </g>
+  <g fill="#E4E4E7">
+    <rect x="112" y="266" width="44" height="26" rx="5" fill="#A1A1AA"/>
+    <rect x="162" y="266" width="28" height="26" rx="5"/><rect x="196" y="266" width="28" height="26" rx="5"/>
+    <rect x="230" y="266" width="28" height="26" rx="5"/><rect x="264" y="266" width="28" height="26" rx="5"/>
+    <rect x="298" y="266" width="28" height="26" rx="5"/><rect x="332" y="266" width="28" height="26" rx="5"/>
+    <rect x="366" y="266" width="28" height="26" rx="5"/><rect x="400" y="266" width="28" height="26" rx="5"/>
+    <rect x="434" y="266" width="54" height="26" rx="5" fill="#A1A1AA"/>
+  </g>
+  <g fill="#E4E4E7">
+    <rect x="112" y="300" width="54" height="26" rx="5" fill="#A1A1AA"/>
+    <rect x="172" y="300" width="28" height="26" rx="5"/><rect x="206" y="300" width="28" height="26" rx="5"/>
+    <rect x="240" y="300" width="28" height="26" rx="5"/><rect x="274" y="300" width="28" height="26" rx="5"/>
+    <rect x="308" y="300" width="28" height="26" rx="5"/><rect x="342" y="300" width="28" height="26" rx="5"/>
+    <rect x="376" y="300" width="28" height="26" rx="5"/><rect x="410" y="300" width="78" height="26" rx="5" fill="#B45309"/>
+  </g>
+  <g fill="#D4D4D8">
+    <rect x="112" y="334" width="38" height="26" rx="5"/><rect x="156" y="334" width="38" height="26" rx="5"/>
+    <rect x="200" y="334" width="184" height="26" rx="5" fill="#F4F4F5"/>
+    <rect x="390" y="334" width="32" height="26" rx="5"/><rect x="428" y="334" width="60" height="26" rx="5"/>
+  </g>
+</svg>

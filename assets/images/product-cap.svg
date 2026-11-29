@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Brushed Twill Field Cap">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#FBFBF9"/><stop offset="100%" stop-color="#ECEAE4"/></radialGradient>
+    <linearGradient id="capGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0F5132"/><stop offset="100%" stop-color="#08331F"/></linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="434" rx="176" ry="20" fill="#18181B" fill-opacity="0.1"/>
+  <!-- Crown -->
+  <path d="M148 334 C148 186, 424 176, 434 322 L148 334 Z" fill="url(#capGrad)"/>
+  <!-- Seam Lines -->
+  <path d="M290 198 C272 246, 268 290, 268 330" fill="none" stroke="#062817" stroke-width="3"/>
+  <circle cx="290" cy="192" r="9" fill="#08331F"/>
+  <!-- Curved Brim -->
+  <path d="M148 334 C240 310, 396 312, 492 346 C440 378, 250 374, 148 334 Z" fill="#0B3D25"/>
+</svg>

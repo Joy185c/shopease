@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Relaxed Tapered Chino Trousers">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#FBFBF9"/><stop offset="100%" stop-color="#ECEAE4"/></radialGradient>
+    <linearGradient id="chino" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#C9B99F"/><stop offset="100%" stop-color="#A69376"/></linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="516" rx="124" ry="14" fill="#18181B" fill-opacity="0.08"/>
+  <!-- Waistband -->
+  <rect x="196" y="106" width="208" height="32" rx="4" fill="#9A8669"/>
+  <!-- Left & Right Legs -->
+  <path d="M196 138 L404 138 L420 494 L334 494 L300 250 L266 494 L180 494 Z" fill="url(#chino)"/>
+  <!-- Fly & Pocket Seams -->
+  <line x1="300" y1="138" x2="300" y2="220" stroke="#857154" stroke-width="3"/>
+  <path d="M198 148 L226 196 M402 148 L374 196" stroke="#857154" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="300" cy="122" r="5" fill="#52525B"/>
+</svg>
