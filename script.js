@@ -926,9 +926,16 @@ function scrollToSection(sectionId) {
   };
 
   if (navCollapseEl && navCollapseEl.classList.contains("show") && typeof bootstrap !== "undefined") {
+    let scrolled = false;
+    const runOnce = function () {
+      if (scrolled) return;
+      scrolled = true;
+      performScroll();
+    };
+    navCollapseEl.addEventListener("hidden.bs.collapse", runOnce, { once: true });
     const bsCollapse = bootstrap.Collapse.getOrCreateInstance(navCollapseEl);
     bsCollapse.hide();
-    window.setTimeout(performScroll, 180);
+    window.setTimeout(runOnce, 380);
   } else {
     performScroll();
   }
@@ -972,7 +979,7 @@ function setupNavigation() {
   function syncActiveNavOnScroll() {
     scrollTicking = false;
     const header = document.getElementById("site-header");
-    const offset = (header ? header.getBoundingClientRect().height : 72) + 48;
+    const offset = (header ? header.getBoundingClientRect().height : 72) + 60;
     const scrollPos = window.scrollY + offset;
 
     let currentId = "hero";
@@ -982,6 +989,11 @@ function setupNavigation() {
         currentId = trackedSections[i];
       }
     }
+
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) {
+      currentId = "products";
+    }
+
     updateActiveNavLink(currentId);
   }
 
